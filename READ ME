@@ -1,0 +1,33 @@
+# Superstore Sales Revenue Distribution Analysis
+
+A professional data analytics project utilizing **Python**, **Pandas**, and **Seaborn** to evaluate core business revenue performance and visualize market distribution mechanics across retail inventory segments.
+
+## 📊 Visualized Executive Insights
+
+### 1. Market Sector & Core Category Performance
+Our data demonstrates that **Technology is the primary revenue engine**, driving **36.6%** of total incoming sales, while Furniture closely follows at 32.2%.
+
+### 2. Supply Logistics & Inventory Volume
+Standard Class logistics remain the overwhelmingly preferred shipment option, capturing nearly 60% of absolute distribution volume. In product demand, **Phones** and **Chairs** represent the top core sales revenue contributors.
+
+---
+
+## 📈 Generated Executive Visualizations
+
+Below are the distribution metrics automatically calculated and rendered via our analysis script:
+
+![Core Revenue Distribution Analysis](portfolio_sales_analysis.png)
+
+---
+
+## 🛠️ Tech Stack & Implementation Details
+* **Language:** Python 3.14
+* **Core Libraries:** Pandas (Data Wrangling), Matplotlib & Seaborn (High-Resolution Visualizations)
+* **Environment:** Version Control tracked via Git
+
+### How To Execute Locally
+# 1. Clone the repository
+git clone [https://github.com/BJabado/Superstore-Sales-Revenue-Analysis.git](https://github.com/BJabado/Superstore-Sales-Revenue-Analysis.git)
+
+# 2. Run the analysis script
+python analysis.py
